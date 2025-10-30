@@ -1,0 +1,1 @@
+These are the scripts I use to configure the order of MP3 files to listen to in my https://shokz.com/products/openswim[OpenSwin headphones].
